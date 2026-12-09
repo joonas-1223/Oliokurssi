@@ -1,13 +1,13 @@
 #include "myclass.h"
 
 MyClass::MyClass(QObject *parent) : QObject(parent){
-    // Signaalin yhdistäminen slottiin
+
     connect(this, &MyClass::mySignal,
             this, &MyClass::mySlot);
 }
 
 void MyClass::raiseMySignal(){
-    
+
     emit mySignal();
 }
 
